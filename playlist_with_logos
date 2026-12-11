@@ -1,0 +1,277 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/radio_7.png" group-title="Česká rádia",Rádio 7
+http://icecast8.play.cz/radio7-128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/radio_beat.png" group-title="Česká rádia",Rádio Beat
+http://icecast2.play.cz/radiobeat128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/bikers_radio_doupe.png" group-title="Česká rádia",Bikers Radio Doupě
+https://icecast7.play.cz/bikersradiodoupe128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/black_hornet.png" group-title="Česká rádia",Black Hornet
+http://icecast2.play.cz/bhradio-192.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/blanik.png" group-title="Česká rádia",Blaník
+http://ice.abradio.cz/blanikcz128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/blanik_oldies.png" group-title="Česká rádia",Blaník Oldies
+https://ice.radia.cz/oldiesradio128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/blanik_zive.png" group-title="Česká rádia",Blaník živé
+http://ice.abradio.cz/blanikfm128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/bonton.png" group-title="Česká rádia",Bonton
+http://ice.actve.net/fm-bonton-128
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/calimeroclub.png" group-title="Česká rádia",Calimeroclub
+http://live.topradio.cz:8000/calimero192
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cesky_rozhlas_d_dur.png" group-title="Česká rádia",Cesky Rozhlas D-dur
+http://amp.cesnet.cz:8000/cro-d-dur-256.ogg
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cesky_rozhlas_jazz.png" group-title="Česká rádia",Cesky Rozhlas Jazz
+https://rozhlas.stream/jazz_high.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/chat_radio.png" group-title="Česká rádia",Chat Rádio
+https://radio.chatujme.cz:8000/chatradio
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/city_fm.png" group-title="Česká rádia",City FM
+http://ice.abradio.cz/cityfm128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/city_milenium.png" group-title="Česká rádia",City Milenium
+http://ice.abradio.cz:8000/citymi128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/classic_praha.png" group-title="Česká rádia",Classic Praha
+http://icecast8.play.cz/classic128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/click_country.png" group-title="Česká rádia",Click & Country
+http://radio.clickandcountry.cz:8000/clickandcountry.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/color_music.png" group-title="Česká rádia",COLOR Music
+https://icecast8.play.cz/color128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/comedy_club_r_dio_diana.png" group-title="Česká rádia",Comedy Club R@dio DIANA
+https://westradio.cz/radio/8010/radio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/coop_tip.png" group-title="Česká rádia",COOP TIP
+http://ice4.abradio.cz/coop128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/country_radio.png" group-title="Česká rádia",Country Radio
+http://icecast4.play.cz/country128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/crazy_radio.png" group-title="Česká rádia",Crazy Rádio
+http://live.topradio.cz:8000/crazy128
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro_vysocina.png" group-title="Česká rádia",CRo Vysocina
+https://rozhlas.stream/vysocina_high.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro_wave.png" group-title="Česká rádia",Cro Wave
+http://amp.cesnet.cz:8000/cro-radio-wave.flac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro_zurnal.png" group-title="Česká rádia",CRo zurnal
+https://rozhlas.stream/radiozurnal_aac_128.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cas.png" group-title="Česká rádia",Čas
+http://icecast6.play.cz/casradio128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cas_rock.png" group-title="Česká rádia",Čas Rock
+https://icecast9.play.cz/casrock192.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cesky_rozhlas_brno.png" group-title="Česká rádia",Český rozhlas Brno
+https://rozhlas.stream/brno.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro_d_dur.png" group-title="Česká rádia",ČRo D-dur
+http://amp.cesnet.cz:8000/cro-d-dur.flac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro_dvojka.png" group-title="Česká rádia",ČRo Dvojka
+http://icecast6.play.cz/cro2-128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro_jazz.png" group-title="Česká rádia",ČRo Jazz
+http://amp.cesnet.cz:8000/cro-jazz.flac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro_olomouc.png" group-title="Česká rádia",ČRo Olomouc
+https://rozhlas.stream/olomouc_low.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro_ostrava.png" group-title="Česká rádia",ČRo Ostrava
+https://rozhlas.stream/ostrava_high.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro_plus.png" group-title="Česká rádia",ČRo Plus
+https://rozhlas.stream/plus_low.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro_vltava.png" group-title="Česká rádia",Čro Vltava
+https://amp.cesnet.cz:8443/cro3.flac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro_wave_2.png" group-title="Česká rádia",ČRo Wave
+https://rozhlas.stream/wave_mp3_256.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro_zurnal_2.png" group-title="Česká rádia",ČRo žurnál
+http://icecast8.play.cz/cro1-128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cro3_vltava.png" group-title="Česká rádia",Čro3 Vltava
+http://amp.cesnet.cz:8000/cro3-256.ogg
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/dance_radio.png" group-title="Česká rádia",Dance Radio
+http://ice.actve.net/dance-radio128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/dance_club.png" group-title="Česká rádia",Dance Club
+https://ice4.abradio.cz/dance128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/dance_cz.png" group-title="Česká rádia",Dance cz
+https://ice.actve.net/dance-radio128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/depeche_mode.png" group-title="Česká rádia",Depeche Mode
+https://ice4.abradio.cz/depeche128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/diana_retro_club.png" group-title="Česká rádia",Diana – Retro Club
+https://westradio.cz/radio/8000/radio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/dnbtv.png" group-title="Česká rádia",DNBTV
+https://ice3.abradio.cz/shadowbox128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/ellis.png" group-title="Česká rádia",ELLIS
+http://stream.laut.fm/ellis
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/energic.png" group-title="Česká rádia",Energic
+https://icecast9.play.cz/energic.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/evropa_2.png" group-title="Česká rádia",Evropa 2
+https://ice.actve.net/fm-evropa2-128
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/evropa2_you_flashbacky.png" group-title="Česká rádia",Evropa2 You Flashbacky
+https://ice.actve.net/web-e2-flashback
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/expres.png" group-title="Česká rádia",Expres
+http://icecast5.play.cz:8000/expres128mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/express_fm.png" group-title="Česká rádia",Express FM
+http://icecast8.play.cz/expres128mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/fajn.png" group-title="Česká rádia",Fajn
+http://ice.abradio.cz/fajn128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/fajn_fresh.png" group-title="Česká rádia",Fajn Fresh
+https://ice.abradio.cz/fajnfresh128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/fajn_rock_music.png" group-title="Česká rádia",Fajn rock music
+http://icecast2.play.cz/fajnrock192.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/fed_s_trap_radio.png" group-title="Česká rádia",Fed's Trap Radio
+https://backend.fedstrapradio.com:8000/radio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/flash_radio.png" group-title="Česká rádia",FLASH Radio
+http://185.47.222.75:8750/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/radio_folk.png" group-title="Česká rádia",Radio Folk
+http://mp3stream2.abradio.cz:8000/folk320.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/radio_fonlord.png" group-title="Česká rádia",Radio Fonlord
+https://a5.asurahosting.com:6530/radio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/free_radio_107_fm.png" group-title="Česká rádia",Free Rádio 107 FM
+http://icecast8.play.cz/freeradio128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/freerave_cz.png" group-title="Česká rádia",FREERAVE.CZ
+http://164.68.122.137:8061/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/frekvence_1.png" group-title="Česká rádia",Frekvence 1
+http://ice.actve.net/fm-frekvence1-aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/frekvence_1_you_ceskoslovenske_hity.png" group-title="Česká rádia",Frekvence 1 - You Československé hity
+http://ice.actve.net/web-e2-csweb
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/frekvence_1_you_legendy.png" group-title="Česká rádia",Frekvence 1 - You Legendy
+http://ice.actve.net/web-f1-legendy
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/frekvence_1_you_osmdesatky.png" group-title="Česká rádia",Frekvence 1 - You Osmdesátky
+http://ice.actve.net/web-80
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/fresh_103_6.png" group-title="Česká rádia",Fresh 103.6
+https://icecast.beatzone.cz/radio/8000/128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/funkstar.png" group-title="Česká rádia",Funkstar
+https://funkstar.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hana.png" group-title="Česká rádia",Haná
+http://icecast8.play.cz/hana128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hady.png" group-title="Česká rádia",Hády
+http://46.36.36.149:8000/live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/helax.png" group-title="Česká rádia",Helax
+http://ice.abradio.cz/helax128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hey.png" group-title="Česká rádia",HEY
+http://icecast3.play.cz/hey-radio128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_city_brno.png" group-title="Česká rádia",Hit City Brno
+http://ice.abradio.cz/magicbrno128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_city_zona_lasky.png" group-title="Česká rádia",hit City zona Lasky
+http://ice.abradio.cz/cityzl128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_contact.png" group-title="Česká rádia",Hit Contact
+https://ice3.abradio.cz/hitradiocontact128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_cerna_hora_128.png" group-title="Česká rádia",Hit Černá Hora 128
+http://ice.abradio.cz/cernahora128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_devadesatka.png" group-title="Česká rádia",Hit Devadesátka
+https://ice2.radia.cz/hit90128.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_faktor.png" group-title="Česká rádia",Hit Faktor
+https://ice.abradio.cz/faktor128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_fm.png" group-title="Česká rádia",Hit FM
+http://ice.abradio.cz/hitradiofm128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_fm_crystal.png" group-title="Česká rádia",Hit FM Crystal
+http://ice.abradio.cz/crystal128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_fm_plus.png" group-title="Česká rádia",Hit FM Plus
+http://ice.abradio.cz:8000/fmplus64.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_orion.png" group-title="Česká rádia",HIT Orion
+http://ice.abradio.cz/orion128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_osmdesatka.png" group-title="Česká rádia",Hit Osmdesátka
+https://27753.live.streamtheworld.com/HITRADIO_OSMDESATKA.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_poprock.png" group-title="Česká rádia",Hit PopRock
+http://ice.abradio.cz/hitpoprock128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_vysocina.png" group-title="Česká rádia",Hit Vysočina
+http://ice5.abradio.cz/hitvysocina128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hit_zlin.png" group-title="Česká rádia",Hit Zlín
+https://ice.radia.cz/radiozlin128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/humor.png" group-title="Česká rádia",Humor
+http://mp3stream4.abradio.cz:8000/humor128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/humor_2.png" group-title="Česká rádia",humor 2
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_HUMOR.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/hvezda.png" group-title="Česká rádia",Hvězda
+https://hls.hvezda.info/session01/128k/s.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/impuls.png" group-title="Česká rádia",Impuls
+https://stream.sepia.sk:8000/impuls128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/cherry80.png" group-title="Česká rádia",Cherry80
+https://icecast.beatzone.cz/radio/8630/cherry.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/jih.png" group-title="Česká rádia",Jih
+https://icecast6.play.cz/jih32.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/kiss.png" group-title="Česká rádia",Kiss
+http://icecast4.play.cz/kiss128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/kiss_98_fm.png" group-title="Česká rádia",Kiss 98 FM
+http://icecast2.play.cz:8000/kiss128aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/kiss_delta.png" group-title="Česká rádia",Kiss Delta
+http://icecast1.play.cz:8000/kissdelta192.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/kiss_hady.png" group-title="Česká rádia",Kiss Hady
+http://icecast8.play.cz/kisshady128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/kiss_publikum.png" group-title="Česká rádia",Kiss Publikum
+http://icecast1.play.cz:8000/kisspublikum128aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/koleda.png" group-title="Česká rádia",Koleda
+https://ice3.radia.cz/koleda_64.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/luc_radio.png" group-title="Česká rádia",Luc Radio
+https://cast1.torontocast.com:3800/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/radio_mb.png" group-title="Česká rádia",Rádio MB
+http://icecast3.play.cz/radiomb.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/metal_heart.png" group-title="Česká rádia",Metal Heart
+https://cz.radio-streamhosting.com:8443/metalheartradio128mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/metalomanie.png" group-title="Česká rádia",Metalománie
+http://ice.abradio.cz/metalomanie128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/netro_life.png" group-title="Česká rádia",Netro Life
+https://icecast9.play.cz/netro-life-radio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/nostalgie.png" group-title="Česká rádia",Nostalgie
+https://icecast3.play.cz/radio-nostalgie128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/radio_o_106.png" group-title="Česká rádia",Rádio O 106 
+https://www.radioking.com/play/o106
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/oldies_radio.png" group-title="Česká rádia",Oldies radio
+http://ice.abradio.cz/oldiesradio128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/ostravan.png" group-title="Česká rádia",Ostravan
+http://icecast9.play.cz/radio-ostravan-256.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/pigy_cz_disko_trysko.png" group-title="Česká rádia",Pigy.cz – Disko Trysko
+http://ice.actve.net/web-pg-disko
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/pigy_cz_pisnicky_z_pohadek.png" group-title="Česká rádia",Pigy.cz – Písničky z pohádek
+http://ice.actve.net/web-pg-pisnicky
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/pigy_cz_pohadky.png" group-title="Česká rádia",Pigy.cz – Pohádky
+http://ice.actve.net/web-pg-pohadky
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/pohadka.png" group-title="Česká rádia",pohádka
+http://ice3.abradio.cz/pohadka128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/povidka.png" group-title="Česká rádia",povídka
+https://ice3.abradio.cz/povidka128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/prague_international.png" group-title="Česká rádia",Prague International
+https://rozhlas.stream/radio_prague_int_high.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/praha.png" group-title="Česká rádia",Praha
+http://icecast2.play.cz/cro7-128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/proglas.png" group-title="Česká rádia",Proglas
+http://icecast1.play.cz/proglas96aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/prostor.png" group-title="Česká rádia",Prostor
+https://bcast.spmmedia.cz/prostor-mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/queen_net.png" group-title="Česká rádia",Queen.net
+http://stream.radiojar.com/4gw72qm8u68uv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/radia_cz_fire.png" group-title="Česká rádia",Radia.cz - Fire
+https://ice2.radia.cz/relax-fire64.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/radio_1.png" group-title="Česká rádia",Radio 1
+http://icecast6.play.cz/radio1-128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/relax_kladno.png" group-title="Česká rádia",RELAX Kladno
+http://icecast7.play.cz/relax128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/rock_radio.png" group-title="Česká rádia",ROCK RÁDIO
+http://ice.abradio.cz/rockradio128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/rock_max.png" group-title="Česká rádia",ROCK MAX
+http://ice.abradio.cz/rockmax256.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/rock_cz_rock.png" group-title="Česká rádia",Rock – CZ Rock
+https://ice2.radia.cz/rockzabava128.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/rockova_zabava.png" group-title="Česká rádia",Rocková zábava
+http://ice.abradio.cz/rockzabava128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/samson.png" group-title="Česká rádia",Samson
+http://icecast2.play.cz:8000/samsonfm128aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/sazava.png" group-title="Česká rádia",Sázava
+https://icecast8.play.cz/sazava192.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/seejay.png" group-title="Česká rádia",SeeJay
+http://icecast6.play.cz/seejay128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/signal.png" group-title="Česká rádia",Signál
+http://icecast1.play.cz/signal128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/skyrock.png" group-title="Česká rádia",SKYROCK
+http://icecast8.play.cz/skyrock128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/spin_96_2_fm.png" group-title="Česká rádia",SPIN 96.2 FM
+http://icecast-u2.play.cz:8000/spin128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/stanice_hvezda.png" group-title="Česká rádia",Stanice Hvězda
+https://live.hvezda.info/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/svobodne_radio.png" group-title="Česká rádia",Svobodné rádio
+http://svobodneradio.radioca.st:8859/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/svobodny_vysilac.png" group-title="Česká rádia",Svobodný vysílač
+http://stream.svobodny-vysilac.cz:8000/live.ogg
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/wave.png" group-title="Česká rádia",Wave
+http://rozhlas.stream/wave_mp3_256.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/we_house.png" group-title="Česká rádia",We House
+https://stream.wehouseradio.com/stream/2/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/web_epigon.png" group-title="Česká rádia",Web Epigon
+http://ice3.abradio.cz/epigon128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/wehouse.png" group-title="Česká rádia",WeHouse
+https://stream.wehouseradio.com/stream/1/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/worldradio.png" group-title="Česká rádia",WorldRadio
+https://worldradio100.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/radio_xaver.png" group-title="Česká rádia",Radio Xaver
+https://icecast6.play.cz/radio-xaver.aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/znamka_punku.png" group-title="Česká rádia",Známka Punku
+https://ice.abradio.cz/znamkapunku128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/radio_zun.png" group-title="Česká rádia",Rádio ZUN
+https://stream.zunradio.cz/zun3.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/mirostep/cz-radios/main/logos/dab_plus_top_40.png" group-title="Česká rádia",DAB Plus TOP 40
+https://ice3.radia.cz/dabtop40.mp3
